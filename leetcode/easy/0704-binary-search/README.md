@@ -44,7 +44,7 @@ Explanation: 2 does not exist in nums so return -1
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 31.3 MB (beats 58.63%)  
-**Submitted:** 2026-12-01T17:29:28.401Z  
+**Submitted:** 2026-12-01T17:30:00.692Z  
 
 ```cpp
 class Solution {
